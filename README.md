@@ -1,4 +1,4 @@
-# unraid-templates
+# Unraid Templates
 
 Unraid Community Apps templates for my Docker images.
 
