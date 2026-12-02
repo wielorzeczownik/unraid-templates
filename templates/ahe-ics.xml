@@ -6,6 +6,8 @@
   <Network>bridge</Network>
   <Privileged>false</Privileged>
   <Support>https://github.com/wielorzeczownik/ahe-ics/issues</Support>
+  <DonateText>Like it? Buy me a coffee</DonateText>
+  <DonateLink>https://ko-fi.com/wielorzeczownik</DonateLink>
   <Project>https://github.com/wielorzeczownik/ahe-ics</Project>
   <Overview>Class schedule of AHE Łódź (Akademia Humanistyczno-Ekonomiczna) as an iCalendar feed. It signs in to WPS with your student login and serves /calendar.ics, which you can subscribe to in Google Calendar, Apple Calendar or Outlook.&#xD;
 &#xD;

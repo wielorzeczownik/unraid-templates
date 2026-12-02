@@ -6,6 +6,8 @@
   <Network>bridge</Network>
   <Privileged>false</Privileged>
   <Support>https://github.com/wielorzeczownik/docker-steam-game-idler/issues</Support>
+  <DonateText>Like it? Buy me a coffee</DonateText>
+  <DonateLink>https://ko-fi.com/wielorzeczownik</DonateLink>
   <Project>https://github.com/wielorzeczownik/docker-steam-game-idler</Project>
   <Overview>Steam Game Idler in your browser. It idles games for trading cards and playtime, unlocks achievements and runs around the clock on your server, so you don't need a desktop that stays on.&#xD;
 &#xD;
