@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <Container version="2">
-  <Name>ahe-ics</Name>
+  <Name>AHE-Calendar</Name>
   <Repository>wielorzeczownik/ahe-ics:latest</Repository>
   <Registry>https://hub.docker.com/r/wielorzeczownik/ahe-ics</Registry>
   <Network>bridge</Network>

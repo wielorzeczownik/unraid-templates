@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <Container version="2">
-  <Name>steam-game-idler</Name>
+  <Name>Steam-Game-Idler</Name>
   <Repository>wielorzeczownik/steam-game-idler:latest</Repository>
   <Registry>https://hub.docker.com/r/wielorzeczownik/steam-game-idler</Registry>
   <Network>bridge</Network>
