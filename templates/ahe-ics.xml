@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>ahe-ics</Name>
+  <Repository>wielorzeczownik/ahe-ics:latest</Repository>
+  <Registry>https://hub.docker.com/r/wielorzeczownik/ahe-ics</Registry>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/wielorzeczownik/ahe-ics/issues</Support>
+  <Project>https://github.com/wielorzeczownik/ahe-ics</Project>
+  <Overview>Class schedule of AHE Łódź (Akademia Humanistyczno-Ekonomiczna) as an iCalendar feed. It signs in to WPS with your student login and serves /calendar.ics, which you can subscribe to in Google Calendar, Apple Calendar or Outlook.&#xD;
+&#xD;
+Set an access token if the feed is reachable from outside your LAN, otherwise anyone with the address sees your schedule.</Overview>
+  <Category>Productivity:</Category>
+  <WebUI>http://[IP]:[PORT:8080]/calendar.ics</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/wielorzeczownik/unraid-templates/main/templates/ahe-ics.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/wielorzeczownik/ahe-ics/main/assets/logo.svg</Icon>
+  <Config Name="Port" Target="8080" Default="8080" Mode="tcp" Description="Port of the calendar feed" Type="Port" Display="always" Required="true" Mask="false">8080</Config>
+  <Config Name="WPS login" Target="AHE_USERNAME" Default="" Mode="" Description="Your AHE WPS login" Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="WPS password" Target="AHE_PASSWORD" Default="" Mode="" Description="Your AHE WPS password" Type="Variable" Display="always" Required="true" Mask="true"/>
+  <Config Name="Access token" Target="AHE_CAL_TOKEN" Default="" Mode="" Description="Token required to read the calendar (?token=...), leave empty to keep it open" Type="Variable" Display="always" Required="false" Mask="true"/>
+  <Config Name="Language" Target="AHE_CAL_LANG" Default="pl|en" Mode="" Description="Language of generated labels" Type="Variable" Display="always" Required="false" Mask="false">pl</Config>
+  <Config Name="Exams" Target="AHE_CAL_EXAMS_ENABLED" Default="true|false" Mode="" Description="false leaves exams out of the feed" Type="Variable" Display="always" Required="false" Mask="false">true</Config>
+  <Config Name="Days back" Target="AHE_CAL_PAST_DAYS" Default="60" Mode="" Description="How many days back to fetch when from isn't given" Type="Variable" Display="advanced" Required="false" Mask="false">60</Config>
+  <Config Name="Days ahead" Target="AHE_CAL_FUTURE_DAYS" Default="60" Mode="" Description="How many days ahead to fetch when to isn't given" Type="Variable" Display="advanced" Required="false" Mask="false">60</Config>
+  <Config Name="JSON endpoints" Target="AHE_CAL_JSON_ENABLED" Default="true|false" Mode="" Description="false turns off the .json endpoints" Type="Variable" Display="advanced" Required="false" Mask="false">true</Config>
+  <Config Name="Proxy" Target="HTTPS_PROXY" Default="" Mode="" Description="Proxy for WPS requests, http:// or socks5h://" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Real IP header" Target="REAL_IP_HEADER" Default="" Mode="" Description="Header with the client IP behind a reverse proxy, e.g. CF-Connecting-IP" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Log level" Target="RUST_LOG" Default="info" Mode="" Description="Log level" Type="Variable" Display="advanced" Required="false" Mask="false">info</Config>
+</Container>
