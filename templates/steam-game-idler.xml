@@ -15,7 +15,7 @@ Unofficial image, not affiliated with zevnda or Valve.</Overview>
   <Category>Tools:Utilities</Category>
   <WebUI>http://[IP]:[PORT:5800]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/wielorzeczownik/unraid-templates/main/templates/steam-game-idler.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/zevnda/steam-game-idler/main/src-tauri/icons/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/wielorzeczownik/docker-steam-game-idler/main/assets/logo.svg</Icon>
   <Config Name="Web UI port" Target="5800" Default="5800" Mode="tcp" Description="Port of the web UI" Type="Port" Display="always" Required="true" Mask="false">5800</Config>
   <Config Name="Config" Target="/config" Default="/mnt/user/appdata/steam-game-idler" Mode="rw" Description="Steam session, settings, logs and the machine ID of the PRO license" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/steam-game-idler</Config>
   <Config Name="Time zone" Target="TZ" Default="Etc/UTC" Mode="" Description="Time zone, e.g. Europe/Warsaw" Type="Variable" Display="always" Required="false" Mask="false">Etc/UTC</Config>
