@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Self-hosted tools and utilities packed into Docker images, built and released automatically on GitHub. Each app links to its own repository, report problems in its issues.</Profile>
+  <Icon>https://github.com/wielorzeczownik.png</Icon>
+  <WebPage>https://github.com/wielorzeczownik</WebPage>
+</CommunityApplications>
